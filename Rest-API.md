@@ -4,6 +4,8 @@ To get better documentation than this wiki page: login to the admin dashboard at
 
 ### Authentication
 
+All routes require the "Authorization" header with jwt token. You can get the jwt token like this:
+
 Users:
 
 * [POST] `/api/collections/users/auth-with-password`
