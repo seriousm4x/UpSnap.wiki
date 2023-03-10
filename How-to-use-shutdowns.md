@@ -33,3 +33,10 @@ You can search for your package [here](https://pkgs.alpinelinux.org/packages).
 
 * Cron set to `0 22 * * 1-5`
 * Cmd set to `sshpass -p your_password ssh -o "StrictHostKeyChecking=no" user@hostname "sudo poweroff"`
+
+## Example 3
+
+*Shutdown computer at 00:00 every day.*
+
+* Cron set to `@daily`
+* Cmd set to `sshpass -p password1234 ssh -o "StrictHostKeyChecking=no" root@192.168.0.50 "sudo poweroff"`
