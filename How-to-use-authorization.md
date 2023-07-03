@@ -38,7 +38,7 @@ Up until version 3.0.6 there was no authorization. It is enabled by default sinc
 
 Login tokens are valid for 14 days. If you open UpSnap within these 14 days, the access token gets refreshed for another 14 days.
 
-You can uncrease the lifetime of access tokens in PocketBase's settings. Visit [http://localhost:8090/_/#/settings/tokens](http://localhost:8090/_/#/settings/tokens) and increase `Auth record authentication token duration (in seconds)` for user tokens and `Admins auth token duration (in seconds)` for admin tokens.
+You can increase the lifetime of access tokens in PocketBase's settings. Visit [http://localhost:8090/_/#/settings/tokens](http://localhost:8090/_/#/settings/tokens) and increase `Auth record authentication token duration (in seconds)` for user tokens and `Admins auth token duration (in seconds)` for admin tokens.
 
 # Login via OIDC
 
