@@ -10,7 +10,7 @@ Shutdown consist out of two fields: `Shutdown Cron` and `Shutdown Cmd`.
 
 To test the shutdown command you can exec into your container with `docker exec -it upsnap sh`, then run your command. Default packages to use are `sshpass` to shutdown linux computers or `net rpc` to shutdown windows computers.
 
-# Adding custom apline packages to the container
+# Adding custom alpine packages to the container
 
  If you need additional packages to shutdown computers, that do not ship by default with the container, add the following line to your docker-compose.yml:
 ```yml
