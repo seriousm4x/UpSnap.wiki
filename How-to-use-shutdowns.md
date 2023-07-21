@@ -22,7 +22,7 @@ You can search for your package [here](https://pkgs.alpinelinux.org/packages).
 
 ## Example 1
 
-*Shutdown computer at 04:05 AM with the command `net rpc shutdown -I 192.168.1.13 -U "user%password"` *
+*Shutdown computer at 04:05 AM with the command `net rpc shutdown -I 192.168.1.13 -U "user%password"`*
 
 * Cron set to `5 4 * * *`
 * Cmd set to `net rpc shutdown -I 192.168.1.13 -U "user%password"`
