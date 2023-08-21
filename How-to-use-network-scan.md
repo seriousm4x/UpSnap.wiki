@@ -1,4 +1,4 @@
-![2023-03-10 21_42_35](https://user-images.githubusercontent.com/23456686/224424448-d6311597-27de-44c9-9c27-3a1b4e4ad6a8.png)
+![upsnap-scan](https://github.com/seriousm4x/UpSnap/assets/23456686/2c41bbba-19de-42f1-b40e-baf22d206e38)
 
 # Requirements
 
@@ -10,4 +10,4 @@
 
 When you press the button UpSnap will scan your network (it might take some seconds). The results are shown in a table where you can easily add the found devices.
 
-![network_scan](https://user-images.githubusercontent.com/23456686/224425703-38173ecd-b725-4ee6-852f-f3fc4def66c6.jpg)
+![upsnap-scan-results](https://github.com/seriousm4x/UpSnap/assets/23456686/1cd1414a-c8cd-4f9e-92ae-4713ee5c5828)
