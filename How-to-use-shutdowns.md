@@ -1,10 +1,10 @@
 Shutdown consist out of two fields: `Shutdown Cron` and `Shutdown Cmd`.
 
-![2023-03-10 21_23_54](https://user-images.githubusercontent.com/23456686/224421453-0a53d1a5-b785-4d4b-a474-c27d0a75c4eb.png)
+![upsnap-shutdown](https://github.com/seriousm4x/UpSnap/assets/23456686/c066ab53-993d-4d3f-9a95-2e6d7381b4d4)
+
+* `Shutdown command` is the shell command which is triggered by cron which is ran inside the container (if you use docker) or on your host (if you use the binary). This command will also be executed when you click the green power button on the homepage to shutdown your device.
 
 * `Shutdown Cron` is a common cron expression when to trigger the shutdown command. You can easily create your expression at [crontab.guru](https://crontab.guru/). This can either be enabled or disabled with the toggle to the right.
-
-* `Shutdown Cmd` is the shell command which is triggered by cron which is ran inside the container (if you use docker) or on your host (if you use the binary). This command will also be executed when you click the green power button on the homepage to shutdown your device.
 
 # Testing the command
 
