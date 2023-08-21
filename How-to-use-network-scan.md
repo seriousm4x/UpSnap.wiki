@@ -8,6 +8,6 @@
 
 # Scanning
 
-When you press the button UpSnap will scan your network (it might take some seconds). The results are shown in a table where you can easily add the found devices.
+When you press the button UpSnap will scan your network (it might take some seconds). The results are shown below where you can easily add the found devices.
 
 ![upsnap-scan-results](https://github.com/seriousm4x/UpSnap/assets/23456686/1cd1414a-c8cd-4f9e-92ae-4713ee5c5828)
