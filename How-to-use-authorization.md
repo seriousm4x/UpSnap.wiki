@@ -2,9 +2,9 @@
 
 After installing UpSnap you are prompted to create an admin user. Admin users have full control of everything.
 
-| Register                                                                                                                      | Login                                                                                                                         |
-| ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| ![2023-03-10 21_54_32](https://user-images.githubusercontent.com/23456686/224426345-7bc03b30-167f-4414-bfe5-884c736bb097.png) | ![2023-03-10 22_08_42](https://user-images.githubusercontent.com/23456686/224428677-0a5c9eb8-a67e-4c64-b546-815a5585ea11.png) |
+| Register                                                                                                   | Login                                                                                                      |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| ![upsnap-setup](https://github.com/seriousm4x/UpSnap/assets/23456686/4cfa752b-211b-4b5d-be3f-021abbfad9e7) | ![upsnap-login](https://github.com/seriousm4x/UpSnap/assets/23456686/ef75b65a-7a24-4514-9ee7-52ae784aa579) |
 
 # Managing users
 
