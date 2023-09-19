@@ -1,6 +1,6 @@
 ### Docker
 1. Stop the container if it's running
-2. Add `user: 1000:1000` to your `docker-compose.yml`. Replace 1000 with your $UID:$GID or username
+2. Add `user: 1000:1000` to your `docker-compose.yml`. Replace 1000 with your $UID:$GID
 3. Change folder permissions for the docker volume (create `data` folder if it doesn't exist)
 ```bash
 chown -R 1000:1000 ./data
