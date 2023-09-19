@@ -9,7 +9,7 @@ chown -R 1000:1000 ./data
 
 ### Binary
 
-Grant CAT_NET_RAW to the binary:
+Grant CAT_NET_RAW to the binary (Only needs to be done once):
 ```bash
 sudo setcap cap_net_raw=+ep /path/to/upsnap
 ```
