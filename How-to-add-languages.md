@@ -32,7 +32,7 @@ All `language-COUNTRY` formats should inherit from the base language. See [`de`]
 
 3. On the [accounts page](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/routes/account/%2Bpage.svelte#L17) add your flag emoji with the corresponding language code (same as folder name). Keep it in alphabetical order.
 4. In [DeviceCard](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/lib/components/DeviceCard.svelte#L60) add your locale to the `date-fns` import. Take a look [here](https://github.com/date-fns/date-fns/tree/main/src/locale) which codes are supported by `date-fns`. Keep it in alphabetical order as well.
-5. On your shell:
+5. In your shell:
    ```bash
    pnpm run format
    pnpm run lint
