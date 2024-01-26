@@ -31,7 +31,7 @@ All `language-COUNTRY` formats should inherit from the base language. See [`de`]
    We import `en` as our base translation and then specify our own strings. For more infos on how `typesafe-i18n` works, check the [repo](https://github.com/ivanhofer/typesafe-i18n). There are multiple examples.
 
 3. On the [accounts page](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/routes/account/%2Bpage.svelte#L17) add your flag emoji with the corresponding language code (same as folder name). Keep it in alphabetical order.
-4. In [DeviceCard](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/lib/components/DeviceCard.svelte#L16) import your locale from `date-fns`. Take a look [here](https://github.com/date-fns/date-fns/tree/main/src/locale) which codes are supported by `date-fns`. Keep it in alphabetical order as well.
+4. In [DeviceCard](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/lib/components/DeviceCard.svelte#L16) import your locale from `date-fns` and add it to the [switch statement](https://github.com/seriousm4x/UpSnap/blob/master/frontend/src/lib/components/DeviceCard.svelte#L71) like the others. Take a look [here](https://github.com/date-fns/date-fns/tree/main/src/locale) which codes are supported by `date-fns`. Keep it in alphabetical order as well.
 5. In your shell:
    ```bash
    pnpm run format
