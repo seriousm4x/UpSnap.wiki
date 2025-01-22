@@ -1,4 +1,4 @@
-This project is based on PocketBase, therefore you can use their API. You can check our the documentation here: https://pocketbase.io/docs/api-rules-and-filters/
+This project is based on PocketBase, therefore you can use their API. You can check our the documentation here: https://pocketbase.io/docs/api-records/
 
 To get better documentation than this wiki page: login to the admin dashboard at [localhost:8090/\_/](http://localhost:8090/_/) and click the "API Preview" button at the top right. You should get plenty examples on all things you can do. There is also filtering and much more.
 
@@ -10,9 +10,9 @@ Users:
 
 - [POST] `/api/collections/users/auth-with-password`
 
-Admins:
+Superusers:
 
-- [POST] `/api/admins/auth-with-password`
+- [POST] `/api/collections/_superusers/auth-with-password`
 
 With body:
 
