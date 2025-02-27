@@ -38,7 +38,7 @@ With body:
 - [GET] `/api/upsnap/shutdown/:id` shuts down the device with given id
 - [GET] `/api/upsnap/scan` scans the network for devices
 
-### Example bash script to wake device, do a rsync and shutdown the device:
+### Example bash script to wake device, run rsync and shutdown the device:
 ```bash
 #!/bin/bash
 
