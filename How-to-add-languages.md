@@ -1,5 +1,3 @@
-## Adding a new language
-
 1. Fork this repo and clone your fork
 2. Create your own branch named `add-i18n-LANG`. Example
 ```zsh
