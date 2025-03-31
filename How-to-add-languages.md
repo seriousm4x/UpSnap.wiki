@@ -1,3 +1,5 @@
+## Manually
+
 1. Fork this repo and clone your fork
 2. Create your own branch named `add-i18n-LANG`. Example
 ```zsh
@@ -14,3 +16,7 @@ pnpm run format
 pnpm run lint
 ```
 8. If no warnings/errors show up, commit, push and create a pull request.
+
+## Or use Crowdin
+
+https://crowdin.com/project/upsnap
