@@ -33,6 +33,7 @@ With body:
 ### I've extended the default PocketBase API:
 
 - [GET] `/api/upsnap/wake/:id` wakes the device with given id
+- [GET] `/api/upsnap/wakegroup/:id` wakes the whole device group with given id
 - [GET] `/api/upsnap/sleep/:id` send device with given id to sleep using [sleep-on-lan](https://github.com/SR-G/sleep-on-lan)
 - [GET] `/api/upsnap/reboot/:id` wakes the device with given id
 - [GET] `/api/upsnap/shutdown/:id` shuts down the device with given id
