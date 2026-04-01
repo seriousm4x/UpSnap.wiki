@@ -2,9 +2,9 @@
 
 # Requirements
 
-* Network scan needs `nmap` to be installed.
+* Network scan needs `nmap` to be installed (already included with the Docker image)
 * Put in the IP range of your local network (for example `192.168.0.0/24`).
-* Nmap network scan needs admin/root privileges, so make sure to run UpSnap as admin/root.
+* On Linux, `nmap` network scan requires `NET_RAW` capability, so make sure it is granted to the container/binary.
 
 # Scanning
 
