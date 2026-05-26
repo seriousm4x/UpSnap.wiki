@@ -1,11 +1,3 @@
-# First setup
-
-After installing UpSnap you are prompted to create an admin user. Admin users have full control of everything.
-
-| Register                                                                                                   | Login                                                                                                      |
-| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| ![upsnap-setup](https://github.com/seriousm4x/UpSnap/assets/23456686/4cfa752b-211b-4b5d-be3f-021abbfad9e7) | ![upsnap-login](https://github.com/seriousm4x/UpSnap/assets/23456686/ef75b65a-7a24-4514-9ee7-52ae784aa579) |
-
 # Managing users
 
 To create/change/delete users, visit [http://localhost:8090/users/](http://localhost:8090/users/).
