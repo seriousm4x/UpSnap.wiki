@@ -4,7 +4,7 @@ UpSnap can be run as a non-root user (rootless mode) in Docker or by using the b
 
 ## Docker
 
-**Refer to examples here: [docker-compose.yml](https://github.com/seriousm4x/upsnap/docker-compose.yml)**
+**Refer to examples here: [docker-compose.yml](https://github.com/seriousm4x/UpSnap/blob/master/docker-compose.yml)**
 
 1. Stop the container if it's running
 2. Add `user: 1000:1000` to your `docker-compose.yml`. IMPORTANT note if you use ssh/sshpass in your wake/shutdown commands: this image creates an `upsnap` user and group in order for `ssh` and `sshpass` to work properly. If you want a different UID/GID and use ssh/sshpass, you must build a custom image.
